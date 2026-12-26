@@ -6,6 +6,8 @@
 
 A recommender that combines six AI techniques, then explains in plain words why it picked each film. It can also settle on one film for two people with different tastes.
 
+**[Try it live](https://suleman-movies.streamlit.app)**. If it is asleep, press the button and give it a minute to wake up.
+
 ## Run it
 
 ```bash
