@@ -1,0 +1,121 @@
+movie_id,title,genre,year,duration_minutes,rating,votes,language
+1,Silent Dawn,Romance,2005,108,2.3,54736,Japanese
+2,Lost Abyss,Thriller,1992,83,1.8,122981,Japanese
+3,Phantom Dawn,Horror,2024,133,3.0,309944,French
+4,The Last Mirage,Drama,2017,123,3.5,113886,French
+5,Silent World,Thriller,1996,125,8.6,317526,French
+6,Dark Spark,Animation,2024,95,9.8,199461,English
+7,Electric Voyage,Sci-Fi,2002,170,1.6,347692,Spanish
+8,Shadow World,Horror,1996,128,3.5,334281,French
+9,Broken Code,Sci-Fi,2003,165,3.4,492076,English
+10,Phantom Rift,Drama,2024,173,3.2,243357,Korean
+11,Crimson Rift,Horror,2010,178,8.0,121087,English
+12,Golden Signal,Romance,1994,107,9.2,298365,French
+13,Hidden Rift,Animation,2015,162,5.1,139873,Spanish
+14,Final Spark,Romance,2017,154,4.6,115987,Spanish
+15,Falling Realm,Comedy,1993,94,2.4,84876,Korean
+16,Phantom World,Thriller,2014,156,10.0,278408,French
+17,Electric Dawn,Comedy,2024,176,3.4,337048,French
+18,Silent Voyage,Thriller,2000,138,1.0,379584,French
+19,Falling Mirage,Drama,2022,93,8.8,157471,Japanese
+20,Phantom Legacy,Drama,2013,177,2.5,409224,Japanese
+21,The Last Pulse,Sci-Fi,2021,82,2.0,191306,French
+22,Final Knight,Horror,1995,90,7.6,428831,English
+23,Electric Mirage,Drama,1998,164,5.3,289255,Spanish
+24,Crimson Frontier,Thriller,2003,149,7.8,362689,Spanish
+25,Shadow Signal,Sci-Fi,2018,146,5.1,130973,Spanish
+26,Lost Hunter,Action,2004,155,3.0,38220,English
+27,Final World,Action,2011,89,5.6,147002,Korean
+28,Hidden Circuit,Drama,2020,111,8.1,424360,Korean
+29,Hidden Echo,Comedy,2017,125,4.8,245855,English
+30,Silent Knight,Thriller,2011,93,3.2,100724,Japanese
+31,Savage Horizon,Thriller,2001,115,5.2,459482,English
+32,Savage Vortex,Comedy,1993,163,10.0,439319,English
+33,Lost Mirage,Horror,2000,132,5.4,113065,Korean
+34,Dark Storm,Thriller,1990,129,3.4,412078,Korean
+35,Shadow Fury,Animation,1999,104,3.7,31662,Japanese
+36,Electric Knight,Sci-Fi,1993,86,6.3,264638,Japanese
+37,Broken Knight,Comedy,2001,88,6.4,355005,Spanish
+38,Iron Echo,Horror,1992,159,1.7,345652,Japanese
+39,Neon Frontier,Sci-Fi,2006,106,7.0,165722,Spanish
+40,Crimson Signal,Drama,2009,138,3.8,395193,English
+41,The Last Quest 41,Comedy,1994,148,2.9,140041,Spanish
+42,Midnight World 42,Horror,2013,116,2.4,438122,Japanese
+43,Shadow Pulse 43,Action,2009,164,1.9,461391,Spanish
+44,Crimson Echo 44,Comedy,1999,114,3.5,111430,French
+45,Hidden Blade 45,Romance,2022,142,3.3,477136,English
+46,Lost Rift 46,Thriller,2007,85,1.0,405288,Spanish
+47,Crimson Storm 47,Animation,2017,151,1.1,40449,Spanish
+48,Electric Knight 48,Sci-Fi,1999,135,2.1,162616,French
+49,Dark Code 49,Horror,2005,165,1.9,410005,Japanese
+50,Frozen Pulse 50,Drama,2005,100,9.8,426077,Spanish
+51,Frozen Dawn 51,Drama,2011,180,9.4,421602,Spanish
+52,Crimson Storm 52,Comedy,2014,84,8.7,117619,Spanish
+53,Savage Code 53,Romance,2004,108,1.2,102255,Korean
+54,Golden Dream 54,Comedy,2007,124,6.8,210546,Japanese
+55,Golden Dawn 55,Comedy,2006,102,6.2,140180,English
+56,Silent Pulse 56,Thriller,2012,173,8.1,229796,Japanese
+57,Falling Echo 57,Thriller,2002,112,1.4,229619,English
+58,Falling Vortex 58,Horror,2013,135,1.6,349251,French
+59,Phantom Hunter 59,Comedy,2009,144,3.8,215115,French
+60,Iron Chronicle 60,Romance,1998,104,4.8,494021,Korean
+61,Broken Pulse 61,Romance,2015,150,8.5,160317,French
+62,Hidden Fury 62,Sci-Fi,2019,136,5.0,113041,Japanese
+63,Rising Vortex 63,Drama,1995,116,5.6,332843,Japanese
+64,Golden World 64,Horror,2009,108,8.3,78255,English
+65,Dark Empire 65,Animation,1994,138,4.7,331178,Japanese
+66,Hidden Chronicle 66,Thriller,2021,131,3.2,344963,English
+67,Silent Mirage 67,Thriller,2004,102,8.2,365858,Japanese
+68,Savage Knight 68,Horror,1997,138,2.2,244606,Japanese
+69,Electric Pulse 69,Sci-Fi,2018,158,8.3,468675,Japanese
+70,Frozen Circuit 70,Animation,2000,175,8.8,236966,French
+71,Final Rift 71,Romance,2023,142,6.6,144968,Korean
+72,Lost Chronicle 72,Romance,2005,114,4.0,469203,Japanese
+73,Lost Horizon 73,Drama,2004,129,7.2,371367,Spanish
+74,Lost Fury 74,Thriller,2011,149,5.2,33645,Spanish
+75,Frozen Signal 75,Action,2014,141,1.1,185422,French
+76,Iron Fury 76,Horror,2021,108,3.5,255616,English
+77,Iron Hunter 77,Thriller,2000,139,9.3,327241,Japanese
+78,The Last Signal 78,Action,1995,162,4.9,455479,Korean
+79,Broken Knight 79,Romance,2014,121,2.9,172361,French
+80,Iron Dream 80,Thriller,2006,90,5.2,393704,Japanese
+81,Dark Code 81,Horror,1994,179,9.6,22106,English
+82,Final Legacy 82,Action,1999,110,2.1,351989,English
+83,Neon Legacy 83,Animation,2006,178,4.3,318662,Japanese
+84,Silent Mirage 84,Drama,2009,93,6.2,488004,French
+85,Neon Blade 85,Thriller,2015,171,2.8,311429,Spanish
+86,Silent Chronicle 86,Romance,1997,152,8.0,183034,Japanese
+87,Frozen Blade 87,Sci-Fi,1994,144,6.8,7633,Korean
+88,Rising Echo 88,Thriller,2013,161,9.0,242035,Spanish
+89,Frozen Storm 89,Romance,2024,179,5.4,229366,Japanese
+90,Crimson Hunter 90,Horror,1995,115,8.9,128854,Korean
+91,Neon Pulse 91,Thriller,2011,83,5.4,171401,Spanish
+92,Rising Legacy 92,Sci-Fi,2006,123,3.5,313556,French
+93,Electric Dawn 93,Horror,1995,110,7.5,257155,Japanese
+94,Final Chronicle 94,Animation,2021,137,8.1,49786,French
+95,Final Signal 95,Horror,2009,164,6.2,249124,Japanese
+96,Falling Code 96,Thriller,2011,125,7.3,143038,French
+97,Crimson Empire 97,Comedy,2002,120,2.1,281947,Spanish
+98,Hidden Legacy 98,Animation,2007,172,6.3,399567,Japanese
+99,Phantom Voyage 99,Comedy,2002,117,3.0,95079,French
+100,The Last Chronicle 100,Drama,2007,85,9.8,291119,French
+101,Eternal Rift 101,Animation,1996,81,6.2,247099,Korean
+102,Savage Hunter 102,Drama,1993,112,9.5,251467,English
+103,Lost Signal 103,Animation,1994,153,6.7,29106,Spanish
+104,Eternal Vortex 104,Romance,1995,111,2.1,401788,Korean
+105,Phantom Pulse 105,Horror,2023,128,5.1,233113,French
+106,Neon Fury 106,Romance,1993,158,9.6,53026,Spanish
+107,Hidden Dream 107,Comedy,2000,110,2.6,40355,Spanish
+108,The Last Fury 108,Animation,2020,117,1.3,152049,French
+109,Savage World 109,Horror,2006,180,8.1,310219,Spanish
+110,Frozen Echo 110,Horror,1999,114,8.4,38439,English
+111,Broken Vortex 111,Romance,2008,136,2.1,362065,French
+112,Iron Dream 112,Animation,2018,90,6.4,467313,Korean
+113,Golden Pulse 113,Romance,1991,91,3.1,354526,Japanese
+114,Neon Dawn 114,Romance,1992,177,7.8,247677,Japanese
+115,Savage Dream 115,Drama,2017,161,8.3,48837,Korean
+116,Midnight Fury 116,Sci-Fi,2010,165,1.9,85318,French
+117,Frozen Chronicle 117,Animation,2008,164,9.5,427542,Japanese
+118,Dark Quest 118,Comedy,2010,112,3.9,406037,Korean
+119,Falling Dawn 119,Animation,2016,86,2.7,190676,Japanese
+120,Rising Rift 120,Animation,1993,106,3.4,69688,French
